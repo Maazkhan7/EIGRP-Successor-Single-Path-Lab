@@ -39,6 +39,8 @@ This is the foundation lab for understanding how **DUAL (Diffusing Update Algori
 
 ## 🗺️ Network Topology
 
+![Network topology](images/r1-topology-neighbors-route.png)
+
 ```
    192.168.1.0/24                                              192.168.2.0/24
  ┌───────────────┐                                           ┌───────────────┐
@@ -52,7 +54,7 @@ PC3 ─┘   (2950)   .1     │  R1  │ .1    1.1.1.0/24   .2 │  R2  │  .1
                          EIGRP AS 1                      EIGRP AS 1
 ```
 
-> 📷 Add your Packet Tracer screenshot here: `![Topology](images/topology.png)`
+![Topology](images/topology.png)
 
 ---
 
@@ -331,10 +333,10 @@ traceroute 192.168.2.1             # Verify forwarding path
 📦 EIGRP-Successor-Single-Path
  ┣ 📜 README.md
  ┣ 📂 images
- ┃ ┣ 🖼️ topology.png
  ┃ ┣ 🖼️ r1-topology-neighbors-route.png
- ┃ ┣ 🖼️ r1-traceroute.png
  ┃ ┣ 🖼️ r2-topology-neighbors-route.png
+ ┃ ┣ 🖼️ topology.png
+ ┃ ┣ 🖼️ r1-traceroute.png
  ┃ ┗ 🖼️ r2-traceroute.png
  ┗ 📂 lab-file
    ┗ 📦 EIGRP-Successor-Single-Path.pkt
@@ -345,6 +347,22 @@ traceroute 192.168.2.1             # Verify forwarding path
 ## 🔗 Related Topics
 
 `EIGRP` · `DUAL` · `Successor` · `Feasible Successor` · `Feasible Distance` · `Reported Distance` · `Topology Table` · `Administrative Distance` · `Route Convergence`
+
+---
+
+## 📸 Screenshots
+
+**R2 topology neighbors route**
+
+![R2 topology neighbors route](images/r2-topology-neighbors-route.png)
+
+**R1 traceroute**
+
+![R1 traceroute](images/r1-traceroute.png)
+
+**R2 traceroute**
+
+![R2 traceroute](images/r2-traceroute.png)
 
 ---
 
